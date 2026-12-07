@@ -12,5 +12,5 @@ function parsePort(value: string | undefined): number {
 
 export const config = {
   host: process.env.HOST ?? "127.0.0.1",
-  port: parsePort(process.end.PORT),
+  port: parsePort(process.env.PORT),
 } as const;
