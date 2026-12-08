@@ -14,5 +14,9 @@
     "@types/node": "^24.19.2",
     "oxlint": "^1.90.0",
     "typescript": "~7.0.2"
+  },
+  "dependencies": {
+    "graphql": "^17.1.0",
+    "graphql-yoga": "^6.1.1"
   }
 }
