@@ -11,11 +11,15 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^24.19.2",
+    "drizzle-kit": "^0.31.11",
     "oxlint": "^1.90.0",
     "typescript": "~7.0.2"
   },
   "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "drizzle-orm": "^0.45.4",
     "graphql": "^17.1.0",
     "graphql-yoga": "^6.1.1"
   }
