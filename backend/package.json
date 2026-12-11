@@ -10,7 +10,8 @@
     "lint": "oxlint src",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "drizzle-kit migrate"
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "node src/db/seed.ts"
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
