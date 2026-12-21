@@ -22,5 +22,6 @@ export const typeDefs = /* GraphQL */ `
   type Query {
     health: Health!
     services: [Service!]!
+    service(id: ID!): Service
   }
 `;
