@@ -25,6 +25,12 @@ export const typeDefs = /* GraphQL */ `
     status: ServiceStatus = operational
   }
 
+  input UpdateServiceInput {
+    name: String
+    description: String
+    status: ServiceStatus
+  }
+
   type Query {
     health: Health!
     services: [Service!]!
@@ -33,5 +39,6 @@ export const typeDefs = /* GraphQL */ `
 
   type Mutation {
     createService(input: CreateServiceInput!): Service!
+    updateService(id: ID!, input: UpdateServiceInput!): Service!
   }
 `;

@@ -12,6 +12,16 @@ type CreateServiceInput = {
   status: ServiceStatus;
 };
 
+type UpdateServiceInput = {
+  name?: string | null;
+  description?: string | null;
+  status?: ServiceStatus | null;
+};
+
+type ServiceChanges = Partial<
+  Pick<ServiceRow, "name" | "description" | "status">
+>;
+
 const NAME_MAX_LENGTH = 100;
 const DESCRIPTION_MAX_LENGTH = 500;
 
